@@ -21,6 +21,7 @@
     "react-router-dom": "^7.6.3",
     "react-simple-star-rating": "^5.1.7",
     "react-toastify": "^11.0.5",
+    "react-webcam": "^7.2.0",
     "react-youtube": "^10.1.0",
     "scroll-smooth": "^1.1.1",
     "uniqid": "^5.4.0"
